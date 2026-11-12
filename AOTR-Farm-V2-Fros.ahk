@@ -16,12 +16,12 @@ SendMode "Input"
 ;          then press F8.
 ;
 ;  F8 = start   F6 = pause / resume   F7 = stop   F9 = show what it sees
-;  F10 = settings window (saved to AOTR-Farm-V1-Fros.ini, overrides the defaults below)
+;  F10 = settings window (saved to AOTR-Farm-V2-Fros.ini, overrides the defaults below)
 ; ============================================================================
 
 ; ------------------------- DEFAULT SETTINGS ---------------------------------
-COMBAT_FILE        := "Crnersmacr.txt"     ; your recorded fight
-COMBAT_ANCHOR_MS   := 21500                ; time in COMBAT_FILE when the ability bar appeared
+COMBAT_FILE        := "AOTR-Fight-V2-Fros.txt" ; your V2 fight recording (copy of test.txt)
+COMBAT_ANCHOR_MS   := 21000                ; time in COMBAT_FILE when the ability bar appeared
 REJOIN_MODE        := "smart"              ; "smart" = screen detection, "recording" = replay REJOIN_FILE
 REJOIN_FILE        := "COLO FAILSAFE.txt"  ; your recorded leave + rejoin + mission select
 PLACE_ID           := "13379208636"        ; Attack on Titan Revolution - used to launch the game directly
@@ -31,7 +31,7 @@ RETRY_X            := 1166                 ; Retry button on the results screen
 RETRY_Y            := 846
 LOAD_TIMEOUT_MS    := 60000                ; after Retry, the ability bar must show within this
 REJOIN_TIMEOUT_MS  := 180000               ; a whole rejoin must reach the ability bar within this
-MISSION_TIMEOUT_MS := 180000               ; a game longer than this = stuck, so it rejoins (180 s = 3:00)
+MISSION_TIMEOUT_MS := 90000                ; a game longer than this = stuck, so it rejoins (90 s = 1:30)
 CHECK_EVERY_MS     := 250                  ; how often to look at the screen during a fight
 OVERTIME_KEYS      := ""                   ; keys to tap if the fight recording ends first, e.g. "3,1,2"
 OVERTIME_EVERY_MS  := 1500
@@ -41,7 +41,7 @@ WEBHOOK_PICTURE    := true                 ; attach a screenshot of the results 
 MOD_TARGETS        := "NIGHTMARE, ODDBALL, INJURY PRONE, CHRONIC INJURIES, FOG"  ; smart rejoin ticks these if empty
 STUCK_MS           := 60000                ; smart rejoin: same screen this long = restart Roblox
 ; ----------------------------------------------------------------------------
-INI_FILE := A_ScriptDir "\AOTR-Farm-V1-Fros.ini"
+INI_FILE := A_ScriptDir "\AOTR-Farm-V2-Fros.ini"
 LoadSettings()
 
 #Include AOTR-Screens.ahk
@@ -693,7 +693,7 @@ SG := ""
 SGC := Map()
 
 ; control panel look
-APP_NAME := "AOTR Farm V1 (Fros)"
+APP_NAME := "AOTR Farm V2 (Fros)"
 UI_W := 720, UI_H := 600
 C_BG := "12141A", C_SIDE := "0C0E12", C_CARD := "1A1E26", C_LINE := "262B35"
 C_GOLD := "F2C14E", C_GOLDH := "FFD46E", C_TEXT := "E8EAED", C_MUTED := "8B93A1", C_DIM := "5C6370"
@@ -704,7 +704,7 @@ UI := {page: "", pages: Map(), nav: Map(), btn: Map(), chips: [], mods: Map(), c
 DllCall("winmm\timeBeginPeriod", "UInt", 1)
 OnExit(Cleanup)
 
-; Test helper: AutoHotkey64.exe AOTR-Farm-V1-Fros.ahk --shot <folder>
+; Test helper: AutoHotkey64.exe AOTR-Farm-V2-Fros.ahk --shot <folder>
 ; renders every control panel page off-screen to PNGs, then exits.
 if (A_Args.Length >= 2 && A_Args[1] = "--shot") {
     G.missions := 12, G.wins := 11, G.fails := 1, G.rejoins := 1, G.lastMission := "01:08"
@@ -1175,7 +1175,7 @@ SendWebhook(url, msg, img := "") {
         req := ComObject("WinHttp.WinHttpRequest.5.1")
         req.SetTimeouts(5000, 5000, 10000, 20000)
         req.Open("POST", url, false)
-        json := '{"username":"AOTR Farm V1","content":"' JsonEsc(msg) '"}'
+        json := '{"username":"AOTR Farm V2","content":"' JsonEsc(msg) '"}'
         if (img != "" && FileExist(img)) {
             b := "----AOTRFarm" A_TickCount
             head := "--" b "`r`nContent-Disposition: form-data; name=`"payload_json`"`r`nContent-Type: application/json`r`n`r`n" json
