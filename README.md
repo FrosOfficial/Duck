@@ -1,41 +1,47 @@
-# AOTR Farm V2 - Fros
+# Duck - All In One AOTR Macro | *READ EVERYTHING FIRST BEFORE ASKING QUESTIONS *
+Well not really All in one since *no reiss * but feel free to use it if you have fritz
 
-## Farming
-- Plays your recorded fight the moment your ability bar shows up
-- Clicks Retry as soon as the results screen appears
-- Counts your wins and losses
-- Keeps pressing your chosen keys if the recording ends early
-- Rejoins if a game runs past your time limit
+## English Roblox language only for now
+Other languages can break the rejoin, heal, daily rewards and VIP code. Farming and chests still work.
 
-## Smart Rejoin
-- Rejoins every few games to stay fresh
-- Reads the screen, so it only clicks when the right menu is showing
-- Opens AOTR straight from the game link
-- Ticks your modifiers and never turns one off
-- Restarts Roblox if it closes or gets stuck
-- Stops after too many failed rejoins in a row
+## What it does
+- Farms the Female Titan raid (Freedom) or Outskirts missions over and over
+- Rejoins by itself if it gets stuck or disconnects
+- Heals injuries, opens raid chests and claims daily rewards
+- Kicks people who join your game and sends your rewards to Discord
+- Joins your VIP server (+5% luck) if you put your code in
 
-## Discord Updates
-- Summary every few games with a picture of the results screen
-- Alerts with a picture when something goes wrong
+## What you need
+- Autohotkey v2 (→ www.autohotkey.com) and Roblox in fullscreen at any 16:9 resolution
+- The same build as the recording
 
-## Easy Controls
-- Control panel on F10, every setting saves by itself
-- Small status box in your game
-- F8 start | F6 pause | F7 stop | F9 check screen | F10 panel
+## How to use
+- Close InformaalTask , UNZIP "Duck.zip" File, double click the Start Duck, follow the tour and press F8 to start
+- YOU DO NOT Need INFORMAALTASK Unless you have used it before with your webhook inside it.
 
-## Requirements
-- Roblox fullscreen at 1920x1080
-- AutoHotkey v2
+## How does it know where to click?
+- No AI and no game data
+- AOTR's buttons are always in the same spot on 16:9 fullscreen
+- It screenshots your screen and reads the menus and buttons
+- Then it moves the mouse straight to the button, that's why it snaps
 
-## Setup your Webhook from Informaal
-- Put the AOTR Farm folder inside your InformaalTask folder
-- Open the Autofarm-V2-Fros.ahk File
-- Press F10
-- Go to Discord
-- Then Copy from InformaalTask it grabs your webhook automatically
-- Each version keeps its own settings in its own folder, so moving the folder moves everything
-- DO NOT RUN INFORMAL AND MY FILE AT THE SAME TIME. CLOSE INFORMAL FIRST.
+## Will I get banned?
+- The devs said macros aren't bannable, just don't use it for leaderboard or you can get taken off it
+- Some people got banned from big trades(scrolls, fragments, vessels), not from the macro's. The devs said they updated it though be careful. https://discord.com/channels/1035306790222561414/1156736066934558740/1575112205202890753
+- Don't overdo it and use it at your own risk
+
+## Is it a hack or script?
+- No, it runs outside the game and only uses the same keys and clicks you do
+- Nothing gets injected into Roblox, no executor, no touching the game's memory
+- The screenshots in your debug folder are what Duck sees
+
+## "Potential Dangerous Download"?
+- Discord shows that for every zip
+- No exe in it, the .ahk files are just text you can open in Notepad
+
+## Other game related question may already be inside the Macro such as Builds and Instructions
+
+Check the tour inside Duck before asking.
 
 ---
 The release zip for this version is on the Releases page. Needs [AutoHotkey v2](https://www.autohotkey.com/) and Windows.

@@ -1,0 +1,33 @@
+﻿Duck - a farming macro for Attack on Titan Revolution (by Fros)
+Discord said "Potential Dangerous Download"? Read "Is it a virus?" at the bottom first.
+
+1. Install AutoHotkey v2 (free): https://www.autohotkey.com  - version 2, not 1.1.
+2. Double-click  Start Duck  - it's the only file you need to open. The first time it shows a quick tour - read it, it's short.
+3. Open Attack on Titan Revolution in Roblox and make it fullscreen.
+   IMPORTANT: set your Roblox language to ENGLISH. In other languages Roblox translates AOTR's menus,
+   and rejoining, healing, daily rewards and the VIP code won't work (farming and chests still do).
+4. Press F8 to start farming. F6 pauses, F7 stops, F10 opens the settings, F5 hides the small box.
+
+Pick Missions or Raids at the top of the Home page (F10).
+Discord updates and Discord control are off - add your own webhook / bot on the Discord pages if you want them.
+Already use InformaalTask? On the Discord page press  Copy from InformaalTask  - Duck finds InformaalTask by itself
+(or asks you to pick its Settings.txt). You don't need to move Duck into the InformaalTask folder.
+You don't need to open anything in the "Duck files" folder.
+
+Is it allowed? Duck is a macro, not an exploit: it only presses keys, clicks and looks at the screen.
+Nothing is put inside Roblox and it never reads the game's memory. AOTR staff said macros aren't bannable
+(i2i / Dani, AOTR senior moderator: "macros aren't bannable", "if macros were to become bannable we would
+warn everyone before"). AutoHotkey itself isn't a cheat or an exploit - an AOTR game tester (geo) doesn't
+see AutoHotkey or Python as cheats either. The cursor jumps straight to buttons because Duck already found them in the
+screen picture - it never reads the game's data. Using a macro to climb the leaderboard can get you taken off the leaderboard.
+The quick tour shows the staff messages. Rules can change - use Duck at your own risk.
+
+Is it a virus? No.
+- Discord's "Potential Dangerous Download" popup shows for every .zip and script file. It's about the file TYPE -
+  Discord didn't scan Duck or find anything.
+- There is no .exe in here. Start Duck.ahk and the .ahk files in "Duck files" are plain text: right-click >
+  Open with > Notepad and you can read every line. They run through AutoHotkey, which you install yourself.
+- The .lock files are data, not programs: the fight recordings, build pictures, tour pictures and the logo.
+  They're scrambled so people can't copy the recordings. They can't run on their own - only Duck reads them.
+- Duck only goes online to Discord, and only if you add your own webhook or bot.
+- Some antivirus apps flag AutoHotkey just because it can press keys. That's a known false alarm.
