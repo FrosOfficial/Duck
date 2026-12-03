@@ -1,47 +1,39 @@
-# Duck - All In One AOTR Macro | *READ EVERYTHING FIRST BEFORE ASKING QUESTIONS *
-Well not really All in one since *no reiss * but feel free to use it if you have fritz
+# Duck V4
 
-## English Roblox language only for now
-Other languages can break the rejoin, heal, daily rewards and VIP code. Farming and chests still work.
+My AOTR macro. Not really all in one since no Reiss, but feel free to use it if you have Fritz.
 
 ## What it does
-- Farms the Female Titan raid (Freedom) or Outskirts missions over and over
+- Farms **Outskirts missions**, the **Female Titan raid (Freedom)** or the **Colossal Titan raid (Aberrant)** over and over
+- Female Titan has two builds: **ODDBALL** or **No ODDBALL**
+- Want to use your own recording? Duck plays it like you recorded it and still skips cutscenes and opens chests
 - Rejoins by itself if it gets stuck or disconnects
 - Heals injuries, opens raid chests and claims daily rewards
 - Kicks people who join your game and sends your rewards to Discord
-- Joins your VIP server (+5% luck) if you put your code in
+- Joins your **VIP server** if you put your code in
 
 ## What you need
-- Autohotkey v2 (→ www.autohotkey.com) and Roblox in fullscreen at any 16:9 resolution
-- The same build as the recording
+- **Windows** (no Mac or Linux, AutoHotkey is Windows only)
+- [**AutoHotkey v2**](https://www.autohotkey.com/)
+- Roblox **fullscreen** at any **16:9** resolution
+- Roblox in **English** with the **default font**
+- The **same build** as the recording, Duck shows it before you start
 
 ## How to use
-- Close InformaalTask , UNZIP "Duck.zip" File, double click the Start Duck, follow the tour and press F8 to start
-- YOU DO NOT Need INFORMAALTASK Unless you have used it before with your webhook inside it.
+- Close InformaalTask and your old Duck (**F12**)
+- Download **Duck-V4.zip** and unzip it
+- Double click **Start Duck**
+- Follow the tour and press **F8**
+- You don't need InformaalTask
 
-## How does it know where to click?
-- No AI and no game data
-- AOTR's buttons are always in the same spot on 16:9 fullscreen
-- It screenshots your screen and reads the menus and buttons
-- Then it moves the mouse straight to the button, that's why it snaps
+## Is it safe?
+- It doesn't inject anything or touch the game's memory
+- It just looks at your screen and presses the same keys and clicks you do
+- The devs said macros aren't bannable, just don't use it for leaderboard
+- Use it at your own risk
 
-## Will I get banned?
-- The devs said macros aren't bannable, just don't use it for leaderboard or you can get taken off it
-- Some people got banned from big trades(scrolls, fragments, vessels), not from the macro's. The devs said they updated it though be careful. https://discord.com/channels/1035306790222561414/1156736066934558740/1575112205202890753
-- Don't overdo it and use it at your own risk
+## License
+- The code is free to use but not for money, check the LICENSE
+- The recordings, pictures and the duck logo are mine
 
-## Is it a hack or script?
-- No, it runs outside the game and only uses the same keys and clicks you do
-- Nothing gets injected into Roblox, no executor, no touching the game's memory
-- The screenshots in your debug folder are what Duck sees
-
-## "Potential Dangerous Download"?
-- Discord shows that for every zip
-- No exe in it, the .ahk files are just text you can open in Notepad
-
-## Other game related question may already be inside the Macro such as Builds and Instructions
-
-Check the tour inside Duck before asking.
-
----
-The release zip for this version is on the Releases page. Needs [AutoHotkey v2](https://www.autohotkey.com/) and Windows.
+## Older versions
+- Check **Releases**
